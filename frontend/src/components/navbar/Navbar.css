@@ -1,0 +1,35 @@
+
+.navbar{
+    width: 100%;
+    height: 90px;
+    background: dodgerblue;
+    display: flex;
+    align-items: center;
+    justify-content: space-around;
+    color: white;
+}
+.pages{
+    display: flex;
+    align-items: center;
+    gap: 50px;
+    font-size: 25px;
+}
+.pages a{
+    color: white;
+    text-decoration: none;
+}
+.pages a:hover{
+    text-decoration: underline;
+}
+.logoBrand{
+    color: white;
+}
+.navbar a{
+    text-decoration: none;
+}
+
+
+
+
+
+
