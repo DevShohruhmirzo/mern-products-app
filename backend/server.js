@@ -10,7 +10,7 @@ app.use(express.json())
 app.get("/", (req, res) => res.json({ status: "ok" }))
 app.use("/api/products", productRoutes )
 
-mongoose.connect(process.env.MONGODB_URL)
+mongoose.connect(process.env.MONGODB_URL, { dbName: process.env.DB_NAME || "mern_products" })
 .then(()=>console.log("Mongodbga ulandi"))
 .catch((err)=>console.log("Mongodbga ulanib bo'lmadi", err))
 
